@@ -1,39 +1,39 @@
-0.0.0.0 play.google.com
-0.0.0.0 dl.google.com
-0.0.0.0 dl-ssl.google.com
-0.0.0.0 android.clients.google.com
-0.0.0.0 android.com
-0.0.0.0 accounts.google.com
-0.0.0.0 mtalk.google.com
-0.0.0.0 play.googleapis.com
-0.0.0.0 android.googleapis.com
-0.0.0.0 fcm.googleapis.com
-0.0.0.0 gcm-http.googleapis.com
-0.0.0.0 gcm-xmpp.googleapis.com
-0.0.0.0 googleapis.com
-0.0.0.0 *.googleapis.com
-0.0.0.0 gvt1.com
-0.0.0.0 *.gvt1.com
-0.0.0.0 gvt2.com
-0.0.0.0 *.gvt2.com
-0.0.0.0 gvt3.com
-0.0.0.0 *.gvt3.com
-0.0.0.0 gvt4.com
-0.0.0.0 *.gvt4.com
-0.0.0.0 ggpht.com
-0.0.0.0 *.ggpht.com
-0.0.0.0 gstatic.com
-0.0.0.0 *.gstatic.com
-0.0.0.0 googleusercontent.com
-0.0.0.0 *.googleusercontent.com
-0.0.0.0 play.googleusercontent.com
-0.0.0.0 clients.google.com
-0.0.0.0 clients1.google.com
-0.0.0.0 clients2.google.com
-0.0.0.0 clients3.google.com
-0.0.0.0 clients4.google.com
-0.0.0.0 clients5.google.com
-0.0.0.0 clients6.google.com
-0.0.0.0 connectivitycheck.gstatic.com
-0.0.0.0 connectivitycheck.android.com
-0.0.0.0 pki.google.com
+play.google.com
+dl.google.com
+dl-ssl.google.com
+android.clients.google.com
+android.com
+accounts.google.com
+mtalk.google.com
+play.googleapis.com
+android.googleapis.com
+fcm.googleapis.com
+gcm-http.googleapis.com
+gcm-xmpp.googleapis.com
+googleapis.com
+*.googleapis.com
+gvt1.com
+*.gvt1.com
+gvt2.com
+*.gvt2.com
+gvt3.com
+*.gvt3.com
+gvt4.com
+*.gvt4.com
+ggpht.com
+*.ggpht.com
+gstatic.com
+*.gstatic.com
+googleusercontent.com
+*.googleusercontent.com
+play.googleusercontent.com
+clients.google.com
+clients1.google.com
+clients2.google.com
+clients3.google.com
+clients4.google.com
+clients5.google.com
+clients6.google.com
+connectivitycheck.gstatic.com
+connectivitycheck.android.com
+pki.google.com
